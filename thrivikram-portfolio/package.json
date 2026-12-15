@@ -1,0 +1,12 @@
+{
+  "name": "thrivikram-automated-portfolio",
+  "version": "1.0.0",
+  "description": "Automated data-driven portfolio with auto-synced resume & AI personal agent",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

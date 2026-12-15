@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "server.js": {
+      "maxDuration": 30,
+      "includeFiles": "{data/portfolio.json,public/**}"
+    },
+    "api/*.js": {
+      "maxDuration": 30,
+      "includeFiles": "{data/portfolio.json,public/resume/**}"
+    }
+  }
+}
